@@ -1,5 +1,5 @@
 const FILES = {
-  ad: 'data1.csv', // giả định: dữ liệu cấp Ad
+  ad: 'data1.csv', 
   adset: 'marketing_adset_data_daily.csv',
   campaign: 'data_campaign_daily.csv',
   eng: 'user_engagement_daily.csv',
